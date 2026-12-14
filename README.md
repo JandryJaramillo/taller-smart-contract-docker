@@ -20,3 +20,6 @@ docker run --rm spocks1699/smart-contract-taller:1.0.0
 docker login
 docker push spocks1699/smart-contract-taller:1.0.0
 docker push spocks1699/smart-contract-taller:latest
+
+## Link
+https://hub.docker.com/r/spocks1699/smart-contract-taller/tags
